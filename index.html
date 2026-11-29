@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RC Client — Minecraft 1.8.9 PVP 客户端</title>
+<meta name="description" content="RC Client：为 Minecraft 1.8.9 打造的现代化 PVP 客户端。Lunar 风格界面、磨砂玻璃、动态模糊、血量牌、透视、延迟与性能优化，一键安装器自动配置 Forge。">
+<meta name="theme-color" content="#0a0f1e">
+<link rel="canonical" href="https://rcclient.cc.cd/">
+<link rel="icon" type="image/png" href="assets/icon-256.png">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RC Client">
+<meta property="og:title" content="RC Client — Minecraft 1.8.9 PVP 客户端">
+<meta property="og:description" content="Lunar 风格界面 · 磨砂玻璃 · 二十余项功能 · 一键安装器">
+<meta property="og:url" content="https://rcclient.cc.cd/">
+<meta property="og:image" content="https://rcclient.cc.cd/assets/icon-256.png">
+<meta name="twitter:card" content="summary">
+
+<!-- 结构化数据 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "RC Client",
+  "operatingSystem": "Windows 10/11 64-bit",
+  "applicationCategory": "GameApplication",
+  "softwareVersion": "1.0",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
+}
+</script>
+
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- 顶部滚动进度 -->
+<div class="progress" id="progress"></div>
+
+<!-- ============ 导航 ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <img class="brand-logo" src="assets/logo.png" alt="RC Client 标志">
+      <span class="brand-name">RC&nbsp;Client</span>
+      <span class="brand-ver">v1.0</span>
+    </a>
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#features">功能</a>
+      <a href="#modules">模块</a>
+      <a href="#preview" class="nav-extra">预览</a>
+      <a href="#faq" class="nav-extra">常见问题</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#download" data-cta>下载 <span class="btn-hint">93.6 MB</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ Hero ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="pill reveal">
+        <span class="pill-dot"></span>
+        v1.0 现已发布 · Forge 1.8.9
+      </div>
+      <h1 class="reveal">
+        让 1.8.9<br><em>焕然一新</em>
+      </h1>
+      <p class="hero-sub reveal">
+        RC Client 是为 Minecraft 1.8.9 打造的现代化客户端：磨砂玻璃界面、
+        二十余项可开关的功能模块，以及一个会自动下载本体与依赖的安装器。
+        下载，双击，开始游戏。
+      </p>
+      <div class="hero-cta reveal">
+        <a class="btn btn-primary btn-lg" href="downloads/RCClientLauncher-Setup-1.0.0.exe" download>
+          <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>
+          下载启动器
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#features">看看有什么</a>
+      </div>
+      <ul class="hero-meta reveal">
+        <li><svg class="ic"><use href="#i-windows"/></svg>Windows 10 / 11 · 64 位</li>
+        <li><svg class="ic"><use href="#i-java"/></svg>Java 8 自动检测</li>
+        <li><svg class="ic"><use href="#i-bolt"/></svg>安装即玩，零配置</li>
+      </ul>
+    </div>
+
+    <!-- 客户端窗口示意 -->
+    <div class="hero-art reveal" aria-hidden="true">
+      <div class="win">
+        <div class="win-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="win-title">RC Client</span>
+        </div>
+        <div class="win-body">
+          <aside class="win-rail">
+            <div class="tile active"><span>视觉</span></div>
+            <div class="tile"><span>实用</span></div>
+            <div class="tile"><span>界面</span></div>
+            <div class="tile"><span>优化</span></div>
+          </aside>
+          <div class="win-grid">
+            <div class="mcard on">
+              <b>动态模糊</b>
+              <i></i>
+              <em><span class="opt">OPTIONS</span><span class="ok">已启用</span></em>
+            </div>
+            <div class="mcard">
+              <b>透视</b>
+              <i></i>
+              <em><span class="opt">OPTIONS</span><span class="off">已关闭</span></em>
+            </div>
+            <div class="mcard on">
+              <b>血量牌</b>
+              <i></i>
+              <em><span class="opt">OPTIONS</span><span class="ok">已启用</span></em>
+            </div>
+            <div class="mcard on">
+              <b>延迟优化</b>
+              <i></i>
+              <em><span class="opt">OPTIONS</span><span class="ok">已启用</span></em>
+            </div>
+            <div class="mcard">
+              <b>自由视角</b>
+              <i></i>
+              <em><span class="opt">OPTIONS</span><span class="off">已关闭</span></em>
+            </div>
+            <div class="mcard on">
+              <b>常亮</b>
+              <i></i>
+              <em><span class="opt">OPTIONS</span><span class="ok">已启用</span></em>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="float-chip chip-1">磨砂玻璃</div>
+      <div class="float-chip chip-2">20+ 模块</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 数据条 ============ -->
+<section class="stats reveal">
+  <div class="stat"><strong>22</strong><span>功能模块</span></div>
+  <div class="stat"><strong>4</strong><span>模块分类</span></div>
+  <div class="stat"><strong>1.8.9</strong><span>Minecraft 版本</span></div>
+  <div class="stat"><strong>0</strong><span>配置成本</span></div>
+</section>
+
+<!-- ============ 功能 ============ -->
+<section class="section" id="features">
+  <header class="section-head reveal">
+    <p class="kicker">Features</p>
+    <h2>该有的，都有</h2>
+    <p class="section-sub">每一项都可以在游戏菜单里单独开关、单独调参。默认只开不影响平衡的部分。</p>
+  </header>
+
+  <div class="feature-grid">
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-glass"/></svg></div>
+      <h3>磨砂玻璃界面</h3>
+      <p>Lunar 风格菜单：卡片网格、分类导航、全局搜索、打开时缩放渐入，半透明模糊背景。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-blur"/></svg></div>
+      <h3>动态模糊</h3>
+      <p>转向时的运动模糊，猴子 / 磷光 / Moulberry 三种样式与强度可调，另有菜单专属高斯模糊。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-heart"/></svg></div>
+      <h3>血量牌</h3>
+      <p>受击后浮现目标卡片：头像、名字、实时血量与圆角血条，粘性跟随直到目标死亡。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-box"/></svg></div>
+      <h3>碰撞框 / 透视</h3>
+      <p>实体碰撞框与 ESP 透视，碰撞箱、发光剪影、生物填充、原样四种样式，颜色透明度可调。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-eye"/></svg></div>
+      <h3>自由视角</h3>
+      <p>长按 Alt 进入第三人称自由观察，身体与前进方向保持不动，自动防隔墙透视。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-mouse"/></svg></div>
+      <h3>原始鼠标输入</h3>
+      <p>绕过系统加速度，读取鼠标原始数据并按灵敏度适配；附带可调色的坐标调试字条。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-gauge"/></svg></div>
+      <h3>延迟优化</h3>
+      <p>关闭垂直同步、解除帧率上限、TCP 即时发送、入站包即时处理、网络线程提优先级。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-spark"/></svg></div>
+      <h3>性能优化</h3>
+      <p>远处生物裁剪、粒子上限、隐藏花草与树苗、按需关闭实体阴影 / 云层 / 雨雪。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-drop"/></svg></div>
+      <h3>视觉清理</h3>
+      <p>水下与岩浆视野清晰、失明无雾、反胃不再晃动视角，配合常亮让你看清一切。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-sword"/></svg></div>
+      <h3>旧版动画</h3>
+      <p>1.7 风格持剑动画、压刀动画、疾跑姿态、受击残影与无抖动受击镜头。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-list"/></svg></div>
+      <h3>VAPE 列表</h3>
+      <p>左上角水印与模块名列表，彩色循环 / 静态渐变 / 固定颜色，每一项文字都可单独显示。</p>
+    </article>
+    <article class="feature reveal">
+      <div class="f-icon"><svg class="ic"><use href="#i-hud"/></svg></div>
+      <h3>HUD 套件</h3>
+      <p>按键显示、FPS / Ping / CPS，全部可拖动、可缩放；Ping 直接探测入口服务器。</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 模块清单 ============ -->
+<section class="section section-alt" id="modules">
+  <header class="section-head reveal">
+    <p class="kicker">Modules</p>
+    <h2>四大分类，二十二个模块</h2>
+    <p class="section-sub">齿轮点进每个模块，里面是它自己的子设置。</p>
+  </header>
+  <div class="module-panels reveal">
+    <div class="mpanel">
+      <h3><svg class="ic"><use href="#i-eye"/></svg>视觉</h3>
+      <div class="chips">
+        <span class="chip">透视</span><span class="chip">碰撞框</span><span class="chip">方块选择</span>
+        <span class="chip">血量牌</span><span class="chip">生物血条</span><span class="chip">TNT 计时</span>
+        <span class="chip">常亮</span><span class="chip">视觉清理</span><span class="chip">动态模糊</span>
+        <span class="chip">旧版动画</span><span class="chip">压刀动画</span><span class="chip">受击残影</span>
+        <span class="chip">清洁粒子</span>
+      </div>
+    </div>
+    <div class="mpanel">
+      <h3><svg class="ic"><use href="#i-gauge"/></svg>实用</h3>
+      <div class="chips">
+        <span class="chip">自由视角</span><span class="chip">强制疾跑</span><span class="chip">原始鼠标</span>
+      </div>
+    </div>
+    <div class="mpanel">
+      <h3><svg class="ic"><use href="#i-layout"/></svg>界面</h3>
+      <div class="chips">
+        <span class="chip">菜单模糊</span><span class="chip">VAPE 列表</span>
+        <span class="chip">按键显示</span><span class="chip">更好的界面</span>
+      </div>
+    </div>
+    <div class="mpanel">
+      <h3><svg class="ic"><use href="#i-spark"/></svg>优化</h3>
+      <div class="chips">
+        <span class="chip">性能优化</span><span class="chip">延迟优化</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 预览 / 启动器 ============ -->
+<section class="section" id="preview">
+  <header class="section-head reveal">
+    <p class="kicker">Launcher</p>
+    <h2>一个会自己干活的启动器</h2>
+    <p class="section-sub">下载、登录、启动，三步。本体、Forge、依赖全部自动配置。</p>
+  </header>
+  <div class="launch-steps reveal">
+    <div class="step">
+      <span class="step-no">01</span>
+      <h3>下载安装</h3>
+      <p>双击安装包，下一步完成。启动器会自动准备 Minecraft 1.8.9 本体、Forge 11.15.1.2318 与全部依赖库。</p>
+    </div>
+    <div class="step">
+      <span class="step-no">02</span>
+      <h3>登录账号</h3>
+      <p>微软正版账号一键登录，或输入名字创建离线账号，随意切换。</p>
+    </div>
+    <div class="step">
+      <span class="step-no">03</span>
+      <h3>启动游戏</h3>
+      <p>点一下启动按钮。模组自动就位，Java 自动检测，内存大小可以在设置里调。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 下载 ============ -->
+<section class="section section-alt" id="download">
+  <div class="dl-card reveal">
+    <div class="dl-info">
+      <h2>下载 RC Client</h2>
+      <p class="dl-sub">Windows 安装包 · 包含启动器与全部游戏文件 · 免费</p>
+      <dl class="dl-meta">
+        <div><dt>文件名</dt><dd><code>RCClientLauncher-Setup-1.0.0.exe</code></dd></div>
+        <div><dt>大小</dt><dd>93.6&nbsp;MB</dd></div>
+        <div><dt>版本</dt><dd>1.0.0（2026-11-28）</dd></div>
+        <div><dt>系统要求</dt><dd>Windows 10 / 11 · 64 位 · 建议 4&nbsp;GB 内存</dd></div>
+        <div class="sha-row"><dt>SHA-256</dt><dd><code id="sha">2D0342CF24EECD2CE048C9A372CE42CB432C8E53362EE24151FEA177C1260E5B</code>
+          <button class="btn btn-ghost btn-xs" id="copySha" type="button">复制</button></dd></div>
+      </dl>
+    </div>
+    <div class="dl-action">
+      <a class="btn btn-primary btn-xl" href="downloads/RCClientLauncher-Setup-1.0.0.exe" download>
+        <svg class="ic"><use href="#i-download"/></svg>
+        下载安装包
+      </a>
+      <p class="dl-note">安装包未做代码签名，浏览器或 Windows 可能提示「未知发布者」，选择「仍要运行」即可。</p>
+      <a class="dl-link" href="downloads/RCClientLauncher-Setup-1.0.0.exe" download>直接链接：RCClientLauncher-Setup-1.0.0.exe</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <header class="section-head reveal">
+    <p class="kicker">FAQ</p>
+    <h2>常见问题</h2>
+  </header>
+  <div class="faq-list reveal">
+    <details class="faq" open>
+      <summary>需要正版账号吗？</summary>
+      <div class="faq-body">不强制。启动器同时支持微软正版账号登录与离线账号，想用哪个用哪个；正版账号可以在登录卡片里一键切换。</div>
+    </details>
+    <details class="faq">
+      <summary>还要自己装 Minecraft 或 Forge 吗？</summary>
+      <div class="faq-body">不用。启动器首次启动会自动下载 Minecraft 1.8.9 本体、Forge 11.15.1.2318、资源文件与全部依赖库；RC Client 模组也会自动放进 mods 目录。你只需要等进度条走完。</div>
+    </details>
+    <details class="faq">
+      <summary>会不会被服务器封号？</summary>
+      <div class="faq-body">RC Client 是 Forge 客户端模组，其中透视等模块会改变对局信息。部分服务器明确禁止第三方客户端或特定模组，请在允许使用的服务器里开启相应功能，遵守服务器规则。</div>
+    </details>
+    <details class="faq">
+      <summary>怎么更新版本？</summary>
+      <div class="faq-body">从本页下载新版本安装包，覆盖安装即可。游戏目录、账号与客户端配置都会保留。</div>
+    </details>
+    <details class="faq">
+      <summary>设置里能改什么？</summary>
+      <div class="faq-body">游戏目录、Java 路径（支持自动检测）、最小 / 最大内存、模组来源（本地文件或 URL）与微软登录参数。进游戏后按右 Shift 打开客户端菜单，那里是全部功能开关。</div>
+    </details>
+    <details class="faq">
+      <summary>遇到 bug 怎么办？</summary>
+      <div class="faq-body">游戏目录 logs 下有完整日志（rcclient 调试信息在 fml-client-latest.log）。反馈时附上日志与客户端版本号，问题会定位得很快。</div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img class="brand-logo" src="assets/logo.png" alt="">
+      <div>
+        <strong>RC Client</strong>
+        <span>rcclient.cc.cd</span>
+      </div>
+    </div>
+    <nav class="footer-nav">
+      <a href="#features">功能</a>
+      <a href="#modules">模块</a>
+      <a href="#download">下载</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <p class="legal">
+      RC Client 是社区作品，与 Mojang Studios 及 Microsoft 无关。<br>
+      Minecraft 是 Mojang Studios 的商标。
+    </p>
+  </div>
+</footer>
+
+</main>
+
+<!-- ============ SVG 图标库 ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+    </symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M3 5.5 10.5 4.4V11H3zM12 4.2 21 3v8h-9zM3 13h7.5v6.6L3 18.5zM12 13h9v8l-9-1.2z"/>
+    </symbol>
+    <symbol id="i-java" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M9.5 8c-1 2-.5 4 1 6s2 4 .5 6M14 8c-1 2-.5 4 1 6s1.8 4 .3 6M4.5 8.5C3 10 3 12.5 5 14.5"/>
+      <path d="M4 20h16" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12z"/>
+    </symbol>
+    <symbol id="i-glass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v16" opacity=".55"/><path d="M11 13h7M11 16.5h5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-blur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5" opacity=".6"/><circle cx="12" cy="12" r="2.2" opacity=".8"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M12 20.5C7 16.5 3 13.3 3 9.3 3 6.4 5.2 4.5 7.8 4.5c1.7 0 3.2.9 4.2 2.4a5 5 0 0 1 4.2-2.4c2.6 0 4.8 1.9 4.8 4.8 0 4-4 7.2-9 11.2z"/>
+    </symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M12 3 21 8v8l-9 5-9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8" opacity=".6"/>
+    </symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>
+    </symbol>
+    <symbol id="i-mouse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <rect x="7" y="2.5" width="10" height="19" rx="5"/><path d="M7 11h10M12 6v3.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14 15.5 9.5"/><circle cx="12" cy="14" r="1.4"/>
+    </symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/>
+    </symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 1 1-13 0C5.5 10 12 3 12 3z"/><path d="M9 14.5a3 3 0 0 0 3 3" stroke-linecap="round" opacity=".6"/>
+    </symbol>
+    <symbol id="i-sword" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20l3-1 11-11 1-4-4 1L4 16z"/><path d="M13.5 6.5l4 4M6 15l3 3"/>
+    </symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M8.5 6h12M8.5 12h12M8.5 18h8"/><path d="m3.5 6 .8.8L6.5 4.6M3.5 12l.8.8 2.2-2.2M3.5 18l.8.8 2.2-2.2"/>
+    </symbol>
+    <symbol id="i-hud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5" opacity=".6"/><rect x="3" y="15" width="7" height="5" rx="1.5" opacity=".6"/><path d="M14 17.5h7" stroke-linecap="round" opacity=".6"/>
+    </symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12" opacity=".6"/>
+    </symbol>
+  </defs>
+</svg>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
