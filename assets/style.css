@@ -777,6 +777,8 @@ code {
 }
 
 .dl-link:hover { border-bottom-color: var(--accent-hi); }
+.dl-mirrors { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.dl-mirrors-label { font-size: 13px; color: var(--text-faint); }
 
 /* ---------- FAQ ---------- */
 
