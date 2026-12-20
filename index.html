@@ -27,6 +27,7 @@
   "operatingSystem": "Windows 10/11 64-bit",
   "applicationCategory": "GameApplication",
   "softwareVersion": "1.0",
+  "dateModified": "2026-12-20",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
 }
 </script>
@@ -50,6 +51,7 @@
       <a href="#features">功能</a>
       <a href="#modules">模块</a>
       <a href="#preview" class="nav-extra">预览</a>
+      <a href="#changelog" class="nav-extra">更新</a>
       <a href="#faq" class="nav-extra">常见问题</a>
     </nav>
     <a class="btn btn-primary btn-sm" href="#download" data-cta>下载 <span class="btn-hint">93.6 MB</span></a>
@@ -70,7 +72,7 @@
     <div class="hero-copy">
       <div class="pill reveal">
         <span class="pill-dot"></span>
-        v1.0 现已发布 · Forge 1.8.9
+        客户端 v1.0 · 2026-12-20 更新 · Forge 1.8.9
       </div>
       <h1 class="reveal">
         让 1.8.9<br><em>焕然一新</em>
@@ -303,7 +305,7 @@
       <dl class="dl-meta">
         <div><dt>文件名</dt><dd><code>RCClientLauncher-Setup-1.0.2.exe</code></dd></div>
         <div><dt>大小</dt><dd>93.6&nbsp;MB</dd></div>
-        <div><dt>版本</dt><dd>1.0.2（2026-12-05）</dd></div>
+        <div><dt>版本</dt><dd>启动器 1.0.2（2026-12-05） · 客户端 v1.0（2026-12-20 更新）</dd></div>
         <div><dt>系统要求</dt><dd>Windows 10 / 11 · 64 位 · 建议 4&nbsp;GB 内存</dd></div>
         <div class="sha-row"><dt>SHA-256</dt><dd><code id="sha">C643739E57CDF7BA93A3A65A20283D53DBFD8781C809352548E9D34183484C1B</code>
           <button class="btn btn-ghost btn-xs" id="copySha" type="button">复制</button></dd></div>
@@ -323,6 +325,38 @@
         <a class="btn btn-ghost btn-xs" href="https://ghproxy.net/https://github.com/Yuanpeien227/rc-webside/releases/download/%E5%8F%91%E8%A1%8C%E7%89%88/RCClientLauncher-Setup-1.0.2.exe">镜像 ③（兜底）</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ============ 更新日志 ============ -->
+<section class="section" id="changelog">
+  <header class="section-head reveal">
+    <p class="kicker">Changelog</p>
+    <h2>更新日志</h2>
+  </header>
+  <div class="faq-list reveal">
+    <details class="faq" open>
+      <summary>2026-12-20 · 客户端 v1.0 更新</summary>
+      <div class="faq-body">
+        <ul>
+          <li><strong>菜单缩放修复</strong>：任意窗口大小下菜单面板都完整铺满，不再缩在左上角。</li>
+          <li><strong>HUD 位置持久化</strong>：按键显示 / FPS / Ping / CPS / 血量牌 / VAPE 列表按屏幕比例保存，切窗口、重启不再错位。</li>
+          <li><strong>模块状态三态</strong>：菜单卡片区分「已启用 / 部分启用 / 未启用」，筛选更准确。</li>
+          <li><strong>渲染防抖</strong>：碰撞框、方块选择、透视改用相机相对渲染，在 ViaRewind 纠偏类服务器（Minemen 等）不再抖动。</li>
+          <li>字体开关、HUD 切窗错位等细节修复。</li>
+        </ul>
+        启动器内重新下载客户端即可更新。
+      </div>
+    </details>
+    <details class="faq">
+      <summary>2026-12-05 · 启动器 1.0.2</summary>
+      <div class="faq-body">
+        <ul>
+          <li>运行库自愈：缺运行库自动补齐，不再永远报「缺少运行库」。</li>
+          <li>下载链国内镜像回退（BMCLAPI / ghfast / ghproxy），移动网络也能装完。</li>
+        </ul>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -347,7 +381,7 @@
     </details>
     <details class="faq">
       <summary>怎么更新版本？</summary>
-      <div class="faq-body">从本页下载新版本安装包，覆盖安装即可。游戏目录、账号与客户端配置都会保留。</div>
+      <div class="faq-body">启动器更新：从本页下载新版本安装包，覆盖安装即可，游戏目录、账号与客户端配置都会保留。客户端（模组本体）更新：启动器会自动从发布页拉取最新 <code>rc-client-v1.0.jar</code>，也可以在启动器的下载页手动点一次重新下载。</div>
     </details>
     <details class="faq">
       <summary>设置里能改什么？</summary>
@@ -378,6 +412,7 @@
       <a href="#features">功能</a>
       <a href="#modules">模块</a>
       <a href="#download">下载</a>
+      <a href="#changelog">更新日志</a>
       <a href="#faq">常见问题</a>
     </nav>
     <p class="legal">

@@ -831,6 +831,22 @@ code {
   line-height: 1.75;
 }
 
+.faq-body ul {
+  margin: 0 0 var(--sp-4);
+  padding-left: 1.15em;
+  display: grid;
+  gap: 6px;
+}
+
+.faq-body li::marker { color: var(--accent, #7c98f4); }
+
+.faq-body li strong {
+  color: var(--text, #e8ecf7);
+  font-weight: 600;
+}
+
+.faq-body ul + * { margin-top: 0; }
+
 /* ---------- 页脚 ---------- */
 
 .footer {
